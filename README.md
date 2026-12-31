@@ -1,47 +1,49 @@
-# Михаил Золотарев
+# Mikhail Zolotarev
 
-Студент 2 курса Южного федерального университета по направлению «Информационные системы и технологии». Основное направление, в котором развиваюсь, — backend-разработка на Go.
+English | [Русский](README.ru.md)
 
-Мне интересно разбираться не только в синтаксисе Go, но и в том, как язык устроен: slices, interfaces, работа с памятью, goroutines, channels, context и синхронизация.
+I am a second-year student at Southern Federal University, studying Information Systems and Technologies. My main area of focus is backend development in Go.
+
+I am interested in understanding not only Go syntax but also how the language works under the hood: slices, interfaces, memory management, goroutines, channels, context, and synchronization.
 
 ## BrainFocus Cloud
 
-С февраля 2026 года участвую в разработке BrainFocus Cloud — командного проекта ЮФУ по кейсу компании «Нейротех».
+Since February 2026, I have been working on BrainFocus Cloud, a Southern Federal University team project based on a case from the Neurotech company.
 
-В команде 6 человек. Отвечаю за backend-направление проекта.
+Our team has six members. I am responsible for backend development.
 
-В рамках проекта:
+My contributions to the project include:
 
-- спроектировал REST API и описал контракт в OpenAPI 3.0;
-- настроил генерацию Go-кода из OpenAPI-спецификации;
-- реализовал регистрацию и авторизацию пользователей;
-- реализовал хеширование и проверку паролей;
-- добавил JWT-аутентификацию и защиту приватных endpoint'ов;
-- разработал API для создания и завершения игровых сессий;
-- реализовал пакетную отправку метрик;
-- написал unit-тесты для компонентов авторизации и JWT;
-- настроил CI через GitHub Actions с `go test`, `go vet`, `gofmt` и проверкой актуальности сгенерированного кода;
-- использовал PostgreSQL и Docker для локальной разработки.
+- Designing the REST API and defining its contract in OpenAPI 3.0.
+- Setting up Go code generation from the OpenAPI specification.
+- Implementing user registration and authorization.
+- Implementing password hashing and verification.
+- Adding JWT authentication and protecting private endpoints.
+- Developing an API for creating and ending game sessions.
+- Implementing batch submission of metrics.
+- Writing unit tests for the authorization and JWT components.
+- Setting up CI with GitHub Actions, including `go test`, `go vet`, `gofmt`, and checks that generated code is up to date.
+- Using PostgreSQL and Docker for local development.
 
-Основной репозиторий BrainFocus Cloud приватный, так как проект разрабатывается командой.
+The main BrainFocus Cloud repository is private because it is a team project.
 
-## Что изучаю сейчас
+## What I am learning now
 
-Сейчас основной фокус на темах, которые нужны для дальнейшего развития в Go backend:
+My current focus is on the fundamentals and skills needed to grow as a Go backend developer:
 
-- алгоритмы и структуры данных;
-- конкурентное программирование в Go;
-- SQL и PostgreSQL;
-- HTTP и проектирование API;
-- устройство backend-сервисов.
+- Algorithms and data structures
+- Concurrent programming in Go
+- SQL and PostgreSQL
+- HTTP and API design
+- Backend service architecture
 
-Также прошёл три последовательных курса Яндекс Лицея по Go:
+I have also completed three consecutive Go courses at Yandex Lyceum:
 
-- Go-1: шаг за шагом;
-- Go-2: шаг за шагом;
-- Go-3: шаг за шагом.
+- Go-1: Step by Step
+- Go-2: Step by Step
+- Go-3: Step by Step
 
-## Технологии
+## Technologies
 
 `Go` `HTTP` `REST API` `OpenAPI` `JWT`
 
@@ -51,12 +53,16 @@
 
 `Concurrency` `gRPC` `Unit Testing`
 
-## Публичные репозитории
+## Public repositories
 
 ### yandex_lyceum_course
 
-Практические задания по Go, выполненные во время обучения на курсах Яндекс Лицея.
+Practical Go assignments completed during my studies at Yandex Lyceum.
 
-## Контакты
+### [Pravka](https://github.com/kokocuk268/Pravka)
+
+An offline Windows utility for automatically correcting typos and incorrect keyboard layouts in Russian and English. Its source code is open under the MIT license.
+
+## Contact
 
 Telegram: [@kokocuk268](https://t.me/kokocuk268)
